@@ -1,4 +1,4 @@
-NB: Numeric literals have bee added to the syntax highlighting since these screenshots were taken.
+NB: Numeric literals have been added to the syntax highlighting since these screenshots were taken.
 
 * Syntax Highlighting Colour Preferences
 
