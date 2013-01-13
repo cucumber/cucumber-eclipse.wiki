@@ -1,3 +1,5 @@
+NB: Numeric Literals have bee added to the syntax highlighting since these screenshots were taken.
+
 * Syntax Highlighting Colour Preferences
 
 ![Screenshot](http://farm9.staticflickr.com/8097/8361733419_05234a9323.jpg)
