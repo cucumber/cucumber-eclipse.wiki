@@ -6,6 +6,6 @@ Welcome to the cucumber-eclipse wiki!
 Feature list in the version available from the update site:
 * [I18n Syntax highlighting](https://github.com/cucumber/cucumber-eclipse/wiki/I18n-Syntax-highlighting)
 * [Pretty Formatting](https://github.com/cucumber/cucumber-eclipse/wiki/Pretty-Formatting)
-* Feature runner with formatters
+* [Feature runner with formatters](https://github.com/cucumber/cucumber-eclipse/wiki/Feature-Runner)
 
  
