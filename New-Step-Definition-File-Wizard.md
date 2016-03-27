@@ -12,4 +12,4 @@ Class Name:[Step-Def(java) file name]
 
 ![Select Step-Definition File Wizard](https://github.com/motivecxs/cucumber-eclipse/blob/master/Images/FileWizard/SelectStepDefFileWizard.jpg)
 
-![New Step-Definition File Wizard](https://github.com/motivecxs/cucumber-eclipse/tree/master/Images/FileWizard/NewStepDefFileWizard.jpg)
+![New Step-Definition File Wizard](https://github.com/motivecxs/cucumber-eclipse/blob/master/Images/FileWizard/NewStepDefFileWizard.jpg)
