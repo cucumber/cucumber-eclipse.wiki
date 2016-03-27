@@ -3,6 +3,7 @@
 - Supports proposals for list of Keywords.
 - Supports proposals for Predefined-Steps/Search based Predefined-Steps by '[Predefined-Step]:[Step-Definition(java)File]' format.
 - Some rules for Content Assistance are highlighted below :
+
 ### a. Rules for Keyword Assistance :
 Populates all Keywords proposal by pressing [Ctrl]+[Space] keys.
 - New line starts with((First word)) any blank space : populates all keywords.
