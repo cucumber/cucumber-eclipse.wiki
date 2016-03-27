@@ -16,4 +16,4 @@ Populates all/search based predefined steps proposal by pressing '[Ctrl]+[Space]
 - If Next word starts with any unmatched step : Populates 'No Proposals'
 
 ### Snapshots : 
-![Content Assistance](https://github.com/motivecxs/cucumber-eclipse/tree/master/Images/ContentAssistance)
+![Content-Assistance-Feature](https://github.com/motivecxs/cucumber-eclipse/blob/master/Images/ContentAssistance/ContentAssistance.jpg)
