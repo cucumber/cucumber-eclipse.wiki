@@ -13,8 +13,10 @@ Populates all Keywords proposal by pressing [Ctrl]+[Space] keys.
 Populates all/search based predefined steps proposal by pressing '[Ctrl]+[Space]' keys.
 - New line MUST be starts with a valid Step-Keyword.
 - If Next word is blank : Populates all predefined steps
-- If Next word starts with any matched step : Populates only matched predefined steps
-- If Next word starts with any unmatched step : Populates 'No Proposals'
+- If Next word starts-with any matched step : Populates only matched predefined steps
+- If Next word starts-with any unmatched step : Populates 'No Proposals'
+- If Next word is any matched step : Populates only matched predefined steps matches with typed word
+- If Next word is any unmatched step : Populates 'No Proposals'
 
 ### Snapshots : 
 ![Content-Assistance-Feature](https://github.com/motivecxs/cucumber-eclipse/blob/master/Images/ContentAssistance/ContentAssistance.jpg)
