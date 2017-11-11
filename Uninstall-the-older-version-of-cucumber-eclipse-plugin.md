@@ -1,4 +1,4 @@
-## ** Uninstall the older version of cucumber-eclipse plugin :** 
+## Uninstall the older version of cucumber-eclipse plugin :
 - To use the latest features of this plugin you must have to uninstall the older version of cucumber-eclipse plugin for your Eclipse.
 - To uninstall cucumber-eclipse feature , Open Eclipse-IDE, Close all feature files opened in editor.
 -- Run **Help** > **About Eclipse** > **Installation Details**, 
