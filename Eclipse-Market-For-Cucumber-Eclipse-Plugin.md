@@ -4,7 +4,7 @@
 
 [Cucumber-Eclipse Plugin](https://github.com/cucumber/cucumber-eclipse) is now available in [Eclipse-Market](https://marketplace.eclipse.org/content/cucumber-eclipse-plugin) place.
 
-## How To Install PLugin From Eclipse Market Place
+## How To Install Plugin From Eclipse Market Place
 - Make sure you are installing cucumber-eclipse plugin freshly in eclipse IDE and older version of plugin must be uninstalled properly from your Eclipse.
 - You may install Cucumber-Eclipse Plugin by clicking the **Install** button from [Eclipse-Market](https://marketplace.eclipse.org/content/cucumber-eclipse-plugin) Place.
 - To install this solution to your Eclipse installation, ensure that:
@@ -14,7 +14,7 @@
 ## Issues and Workaround
 ### Issue-1: An error occurred during the org.eclipse.equinox.internal.p2.engine.phases.CheckTrust phase
 
-While installing plugin from from [Eclipse-Market](https://marketplace.eclipse.org/content/cucumber-eclipse-plugin) Place, if you encounter below issue:
+While installing plugin from [Eclipse-Market](https://marketplace.eclipse.org/content/cucumber-eclipse-plugin) Place, if you encounter below issue:
 
 `An error occurred during the org.eclipse.equinox.internal.p2.engine.phases.CheckTrust phase.`
 `session context was:(profile=epp.package.jee, phase=org.eclipse.equinox.internal.p2.engine.phases.CheckTrust, operand=, action=).`
@@ -33,7 +33,7 @@ Do as below to avoid above issue:
 - Close Eclipse Editor
 - Go to the Eclipse Root directory(e.g. D:\ECLIPSE\eclipse-jee-mars-2-win32-x86_64\eclipse)
 - Open 'artifacts.xml'
-- Search 'cucumber' and comment all cucumber-artifacts like:
+- Search '**cucumber**' and comment/delete all **cucumber-artifacts** like:
 `<artifact classifier='osgi.bundle' id='cucumber.eclipse.editor' version='0.0.18.201711040925'>`
     `<properties size='1'>`
 		`<property name='download.size' value='140820'/>`
@@ -50,7 +50,5 @@ Do as below to avoid above issue:
     `</properties>`
 `</artifact>`
 - Restart Eclipse
-- Install Cucumber-eclipse plugin by from eclipse-market place by clicking and holding the mouse button while dragging the **Install** button icon over the Eclipse IDE open work space and then drop it, by releasing the mouse button, onto an open Workspace.
+- Install Cucumber-eclipse plugin from eclipse-market place by clicking and holding the mouse button while dragging the **Install** button icon over the Eclipse IDE open work space and then drop it, by releasing the mouse button, onto an open Workspace.
 - Plugin is successfully installed.
-
-
