@@ -52,3 +52,4 @@ Do as below to avoid above issue:
 - Restart Eclipse
 - Install Cucumber-eclipse plugin from eclipse-market place by clicking and holding the mouse button while dragging the **Install** button icon over the Eclipse IDE open work space and then drop it, by releasing the mouse button, onto an open Workspace.
 - Plugin is successfully installed.
+- Restart Eclipse
