@@ -3,7 +3,7 @@
 ![Download-Plugin](https://github.com/cucumber/cucumber-eclipse/blob/gh-pages/images/Download.png)
 
 - Please [Download-Plugin-Zip](https://github.com/cucumber/cucumber-eclipse/tree/master/cucumber.eclipse.download/download) from the latest version directory.
-- Plugin is available to download from the below directory : 
+- Plugin is available as Zip and downloaded from the below directory : 
 ```gherkin
  cucumber.eclipse.download\download\{latest-version}\cucumber-eclipse-plugin-{version}.zip
 ```
