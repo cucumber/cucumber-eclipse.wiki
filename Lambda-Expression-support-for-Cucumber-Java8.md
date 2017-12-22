@@ -1,7 +1,7 @@
 # Lambda Expression support for Cucumber-Java8
 
 * Release Version : 0.0.20
-As we all know, with the new Cucumber-Java8 API, we can write our step definitions with lambda expressions. So cucumbe-eclipse plugin is also enhanced to support both Content-Assistance and Glue-code features for Lambda Expressions.
+* As we all know, with the new Cucumber-Java8 API, we can write our step definitions with lambda expressions. So cucumbe-eclipse plugin is also enhanced to support both Content-Assistance and Glue-code features for Lambda Expressions.
 
 ## Features supported for Lambda Expression:
 - Content-Assistance populates all steps used in lambda expressions.
