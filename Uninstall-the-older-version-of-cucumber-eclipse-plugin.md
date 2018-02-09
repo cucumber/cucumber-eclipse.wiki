@@ -3,7 +3,7 @@
 - To uninstall cucumber-eclipse feature , Open Eclipse-IDE, Close all feature files opened in editor.
 -- Run **Help** > **About Eclipse** > **Installation Details**, 
 -- Select the Cucumber Eclipse Feature
--- Click Uninstall.
+-- Click Delete. 
 - If any multiple Cucumber Eclipse Features with different versions available also Uninstall all.
 - As there is no mechanism within Eclipse to permanently and physically uninstall a feature and its plug-ins, you will have to manually remove the files associated with the cucumber-eclipse features and plugin when Eclipse is not running.
 
