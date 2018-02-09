@@ -9,7 +9,7 @@
 
 > **Warning Note:** Be very cautious as to which files you delete, and always have a backup of your Eclipse directory. If you remove the wrong files from these directories, you may have quite some trouble restoring your Eclipse to a stable state. Therefore, unless your hard disk storage capacity is extraordinarily limited, it is recommended that you simply leave the physical files in place.
 
-The **eclipse/features** and **eclipse/plugins** directories are no longer located in exactly those places. One option is to use your operating system's facilities to find all files with names that contain **cucumber.eclipse**.
+In the following, the **eclipse/features** and **eclipse/plugins** directories are no longer located in exactly those places. One option is to use your operating system's facilities to find all files with names that contain **cucumber.eclipse**. The underscore character _ is used to stand in for all the versioning characters in the file names.
 - From your **eclipse/features** directory:
 -- Delete if any existing cucumber-eclipse feature directory named as **cucumber.eclipse.feature_<version>**.
 - From your **eclipse/plugins** directory, Delete the cucumber-eclipse plug-in jars named as: 
