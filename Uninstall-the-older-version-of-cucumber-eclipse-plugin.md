@@ -17,7 +17,7 @@ In the following, the **eclipse/features** and **eclipse/plugins** directories a
 -- **cucumber.eclipse.steps.integration_<version>.jar,** 
 -- **cucumber.eclipse.steps.jdt_<version>.jar**
 
-- Remove existing cucumber-eclipse plugin site url : 
+- Now start Eclipse again and remove the existing cucumber-eclipse plugin site url : 
 -- Run **Window** > **Preferences** > **Install/Update** > **Available Software Sites**, 
 -- Select name/location of Cucumber-Plugin and Click Remove, 
 - Click **Ok**.
