@@ -6,8 +6,8 @@
 * JAR MUST be added into your project class-path (or) the dependency for the project can be added in maven-pom file.
 * This feature can be enabled through **'Cucumber User Settings'** Preference Page : 
 ** User MUST have to configure the **ROOT Package Name/Names with Comma(,) separated** of external Dependencies(JAR/POM...etc) contains all Step-Definition files like:
-- com.google.bdd.gpp or com.google.bdd or com.google for single-package name
-- com.google.bdd.gpp1,com.google.bdd.gpp2,com.google.bdd.gpp3 ... etc for multi-package names
+ ** com.google.bdd.gpp or com.google.bdd or com.google for single-package nam- e
+ ** com.google.bdd.gpp1,com.google.bdd.gpp2,com.google.bdd.gpp3 ... etc for multi-package names
 ** All external Step-Definition list will be auto populated in feature file through 'Content Assistance' feature.
 
 ### How To Use This Feature :
