@@ -4,6 +4,7 @@ Welcome to the cucumber-eclipse wiki!
 * [Plugin website](http://cukes.info/cucumber-eclipse/)
 
 New Feature list in the version available from the update site:
+* [Lambda Expression support for Cucumber Java8 api](https://github.com/cucumber/cucumber-eclipse/wiki/Lambda-Expression-support-for-Cucumber-Java8)
 * [Content Assistance for feature file](https://github.com/cucumber/cucumber-eclipse/wiki/Content-Assistance-for-feature-file)
 * [New Step Definition File Wizard](https://github.com/cucumber/cucumber-eclipse/wiki/New-Step-Definition-File-Wizard)
 * [Auto Generation of Feature Definition Template](https://github.com/cucumber/cucumber-eclipse/wiki/Auto-Generation-of-Sample-Feature-Definition-Template)
