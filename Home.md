@@ -1,9 +1,9 @@
 Welcome to the cucumber-eclipse wiki!
 
 * [Deployment Process](https://github.com/cucumber/cucumber-eclipse/wiki/Doing-a-release)
-* [Plugin website](http://cukes.info/cucumber-eclipse/)
+* [Plugin website](https://cucumber.io/cucumber-eclipse/)
 
-New Feature list in the version available from the update site:
+Features list in the version available from the update site:
 * [Lambda Expression support for Cucumber Java8 api](https://github.com/cucumber/cucumber-eclipse/wiki/Lambda-Expression-support-for-Cucumber-Java8)
 * [Content Assistance for feature file](https://github.com/cucumber/cucumber-eclipse/wiki/Content-Assistance-for-feature-file)
 * [New Step Definition File Wizard](https://github.com/cucumber/cucumber-eclipse/wiki/New-Step-Definition-File-Wizard)
@@ -11,4 +11,4 @@ New Feature list in the version available from the update site:
 * [I18n Syntax highlighting](https://github.com/cucumber/cucumber-eclipse/wiki/I18n-Syntax-highlighting)
 * [Pretty Formatting](https://github.com/cucumber/cucumber-eclipse/wiki/Pretty-Formatting)
 * [Feature runner with formatters](https://github.com/cucumber/cucumber-eclipse/wiki/Feature-Runner)
-* Click through from Step to Step Definition. (Currently only works in English, and from pop up menu)
+* Click through from Step (in any language) to Step Definitions (written with annotations, or lambdas).
