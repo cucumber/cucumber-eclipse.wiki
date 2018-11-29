@@ -5,7 +5,7 @@ Welcome to the cucumber-eclipse wiki!
 
 New features:
 * Click through from Step (in any language) to Step Definitions (written with annotations, or lambdas).
-* Support cucumber expressions (limited on built-in parameter types for now, see #291)
+* Support cucumber expressions, limited on built-in parameter types for now. For example, `I have a {word} ball` is detected, but `I have a {color} ball` will not.
 
 Features list in the version available from the update site:
 * [Lambda Expression support for Cucumber Java8 api](https://github.com/cucumber/cucumber-eclipse/wiki/Lambda-Expression-support-for-Cucumber-Java8)
