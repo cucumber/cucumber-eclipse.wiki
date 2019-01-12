@@ -35,4 +35,5 @@ The deployment script will do:
  * create a release in [GitHub Releases](https://github.com/cucumber/cucumber-eclipse/releases) with assets and a badge `Latest release`
  * deploy to [cucumber eclipse update site for releases](https://github.com/cucumber/cucumber-eclipse-update-site)
 
+NOTE: The Eclipse Marketplace is not automatically updated.
 
