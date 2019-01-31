@@ -2,9 +2,9 @@
 
 ![Eclipse-Marketplace](https://github.com/cucumber/cucumber-eclipse/blob/gh-pages/images/EclipseMarketPPlace.png)
 
-[Cucumber-Eclipse Plugin](https://github.com/cucumber/cucumber-eclipse) is now available in [Eclipse-Market](https://marketplace.eclipse.org/content/cucumber-eclipse-plugin) place.
+[Cucumber-Eclipse Plugin](https://github.com/cucumber/cucumber-eclipse) is now available in [Eclipse-Marketplace](https://marketplace.eclipse.org/content/cucumber-eclipse-plugin).
 
-## How To Install Plugin From Eclipse Market Place
+## How To Install Plugin From Eclipse Marketplace
 - Make sure you are installing cucumber-eclipse plugin freshly in eclipse IDE and older version of the plugin must be uninstalled properly from your Eclipse.
 - You may install Cucumber-Eclipse Plugin by clicking the **Install** button from [Eclipse-Market](https://marketplace.eclipse.org/content/cucumber-eclipse-plugin) Place.
 - To install this solution to your Eclipse installation, ensure that:
