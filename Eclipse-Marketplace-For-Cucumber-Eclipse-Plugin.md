@@ -6,7 +6,7 @@
 
 ## How To Install Plugin From Eclipse Marketplace
 - Make sure you are installing cucumber-eclipse plugin freshly in eclipse IDE and older version of the plugin must be uninstalled properly from your Eclipse.
-- You may install Cucumber-Eclipse Plugin by clicking the **Install** button from [Eclipse-Market](https://marketplace.eclipse.org/content/cucumber-eclipse-plugin) Place.
+- You may install Cucumber-Eclipse Plugin by clicking the **Install** button from [Eclipse-Marketplace](https://marketplace.eclipse.org/content/cucumber-eclipse-plugin).
 - To install this solution to your Eclipse installation, ensure that:
 -- Eclipse is launched and that you click and hold the mouse button while dragging the Install button icon over the Eclipse IDE open  workspace and then drop it, by releasing the mouse button, onto Eclipse open Workspace
 -- You have the Eclipse Marketplace Client (mpc). This will appear in the Help menu as 'Eclipse Marketplace...', and is included with all of the packages available from the Eclipse download page (except Classic Package).
@@ -14,7 +14,7 @@
 ## Issues and Workaround
 ### Issue-1: An error occurred during the org.eclipse.equinox.internal.p2.engine.phases.CheckTrust phase
 
-While installing plugin from [Eclipse-Market](https://marketplace.eclipse.org/content/cucumber-eclipse-plugin) Place, if you encounter below issue:
+While installing plugin from [Eclipse-Marketplace](https://marketplace.eclipse.org/content/cucumber-eclipse-plugin), if you encounter below issue:
 
 `An error occurred during the org.eclipse.equinox.internal.p2.engine.phases.CheckTrust phase.`
 `session context was:(profile=epp.package.jee, phase=org.eclipse.equinox.internal.p2.engine.phases.CheckTrust, operand=, action=).`
