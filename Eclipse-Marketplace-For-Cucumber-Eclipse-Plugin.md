@@ -1,14 +1,14 @@
-## Eclipse-Market Place Details
+## Eclipse-Marketplace Details
 
-![Eclipse-Market Place](https://github.com/cucumber/cucumber-eclipse/blob/gh-pages/images/EclipseMarketPPlace.png)
+![Eclipse-Marketplace](https://github.com/cucumber/cucumber-eclipse/blob/gh-pages/images/EclipseMarketPPlace.png)
 
 [Cucumber-Eclipse Plugin](https://github.com/cucumber/cucumber-eclipse) is now available in [Eclipse-Market](https://marketplace.eclipse.org/content/cucumber-eclipse-plugin) place.
 
 ## How To Install Plugin From Eclipse Market Place
-- Make sure you are installing cucumber-eclipse plugin freshly in eclipse IDE and older version of plugin must be uninstalled properly from your Eclipse.
+- Make sure you are installing cucumber-eclipse plugin freshly in eclipse IDE and older version of the plugin must be uninstalled properly from your Eclipse.
 - You may install Cucumber-Eclipse Plugin by clicking the **Install** button from [Eclipse-Market](https://marketplace.eclipse.org/content/cucumber-eclipse-plugin) Place.
 - To install this solution to your Eclipse installation, ensure that:
--- Eclipse is launched and that you click and hold the mouse button while dragging the Install button icon over the Eclipse IDE open work space and then drop it, by releasing the mouse button, onto Eclipse open Workspace
+-- Eclipse is launched and that you click and hold the mouse button while dragging the Install button icon over the Eclipse IDE open  workspace and then drop it, by releasing the mouse button, onto Eclipse open Workspace
 -- You have the Eclipse Marketplace Client (mpc). This will appear in the Help menu as 'Eclipse Marketplace...', and is included with all of the packages available from the Eclipse download page (except Classic Package).
 
 ## Issues and Workaround
@@ -24,7 +24,7 @@ While installing plugin from [Eclipse-Market](https://marketplace.eclipse.org/co
 ![Installation Issue](https://github.com/cucumber/cucumber-eclipse/blob/gh-pages/images/InstallationIssue.png)
 
 **Root Cause:**
-- The root cause of above issue is cucumber-eclipse plugin is not properly removed from eclipse dirirectory OR another version of cucumber-eclipse pugin is already installed in your eclipse.
+- The root cause of the above issue is cucumber-eclipse plugin is not properly removed from the eclipse directory OR another version of the cucumber-eclipse plugin is already installed in your eclipse.
 
 **Workaround:**
 
@@ -50,6 +50,6 @@ Do as below to avoid above issue:
     `</properties>`
 `</artifact>`
 - Restart Eclipse
-- Install Cucumber-eclipse plugin from eclipse-market place by clicking and holding the mouse button while dragging the **Install** button icon over the Eclipse IDE open work space and then drop it, by releasing the mouse button, onto an open Workspace.
-- Plugin is successfully installed.
+- Install Cucumber-eclipse plugin from the eclipse-marketplace by clicking and holding the mouse button while dragging the **Install** button icon over the Eclipse IDE open workspace and then drop it, by releasing the mouse button, onto an open Workspace.
+- The plugin is successfully installed.
 - Restart Eclipse
