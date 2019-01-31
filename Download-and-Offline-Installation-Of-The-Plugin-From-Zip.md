@@ -11,7 +11,7 @@
 ```gherkin
  cucumber.eclipse.download\download\0.0.19-SNAPSHOT\cucumber-eclipse-plugin-0.0.19-SNAPSHOT.zip
 ```
-## How To Install Plugin locally From Zip
+## How To Install Plugin offline locally From Zip
 - From Eclipse, Open 'Help' -> 'Install New Software...'
 -- Hit 'Add' (top right)
 -- In the Add Repository dialog that is shown Hit 'Archive...' and select the zip file(i.e. cucumber-eclipse-plugin-0.0.19-SNAPSHOT.zip) you downloaded. Also give the Repository a name. 
